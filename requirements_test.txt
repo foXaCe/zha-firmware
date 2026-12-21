@@ -2,4 +2,5 @@ pytest>=8.0
 pytest-asyncio>=0.24
 pytest-cov>=6.0
 pytest-homeassistant-custom-component>=0.13
+habluetooth<10  # 10.x drops recover_adapter, still patched by the test plugin
 syrupy>=4.0
